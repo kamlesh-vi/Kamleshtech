@@ -372,3 +372,26 @@ html{scroll-padding-top:calc(var(--hdr) + 12px)}      /* anchor links (#ai, #pro
   .hs-dots{bottom:78px}                               /* dots were hidden behind the floating "Start a project" button */
   .hs-slide{padding-bottom:112px}
 }
+
+/* ===== Careers page (add at the end of css/style.css) ===== */
+.jobs{display:grid;gap:20px}
+.job{border:1px solid rgba(11,122,117,.25);border-radius:14px;padding:24px 26px;background:#fff;color:#1c2b2a}
+.job-top{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:flex-start}
+.job h3{margin:0 0 6px;font-size:1.35rem}
+.job-meta{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0;list-style:none}
+.job-meta li{font-family:"IBM Plex Mono",monospace;font-size:.78rem;padding:4px 10px;border-radius:999px;background:rgba(11,122,117,.1);color:#0b7a75}
+.job-status{font-family:"IBM Plex Mono",monospace;font-size:.78rem;padding:4px 10px;border-radius:999px;background:#0b7a75;color:#fff}
+.job p{margin:14px 0 0}
+.job h4{margin:18px 0 6px;font-size:1rem}
+.job ul.list{margin:0;padding-left:1.15rem}
+.job ul.list li{margin:4px 0}
+.job-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 28px}
+.job-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:8px}
+.how div{border:1px solid rgba(11,122,117,.2);border-radius:12px;padding:16px 18px;background:#fff;color:#1c2b2a}
+.how b{display:block;font-family:"IBM Plex Mono",monospace;color:#0b7a75;margin-bottom:4px}
+.empty-note{display:none}
+@media (prefers-color-scheme:dark){
+  .job,.how div{background:rgba(255,255,255,.04);color:inherit;border-color:rgba(255,255,255,.14)}
+  .job-meta li{background:rgba(255,255,255,.08);color:#7fe0d8}
+}
