@@ -16,8 +16,8 @@ var PROJECTS = [
 var TECH = [
   ["Drupal","CMS development and modules"],["WordPress","Business sites and blogs"],["PHP","Custom code and back-end logic"],
   ["JavaScript","Front-end behaviour and tooling"],["React","Interactive web applications"],["Node.js","APIs and back-end services"],
-  ["Python","Automation and data tools"],["AI / RAG","Search and assistants on your content"],["AWS","ALB, RDS, S3, CloudFront, Route 53"],
-  ["Linux","Apache, server hardening, logs"],["MySQL","Databases and tuning"],["Git","Version control and deploys"],
+  ["Python","Automation and data tools"],["AI RAG","Search and assistants on your content"],["AWS","ALB, RDS, S3, CloudFront, Route 53"],
+  ["Linux","Apache, server hardening, logs"],["MySQL","Databases and tuning"],["Java", "Custom code, backend development and application logic"],
   ["Performance","Caching and page speed"],["SEO","Audit fixes and bulk updates"]
 ];
 
