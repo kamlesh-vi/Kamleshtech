@@ -44,9 +44,25 @@ h1 em,h2 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var
 .grad{background:linear-gradient(90deg,#6fe3da,#ffb08f);-webkit-background-clip:text;background-clip:text;color:transparent}
 
 /* ---------- 2. Header and navigation ---------- */
+:root{--hdr:72px}                              /* header height: desktop */
+@media (max-width:860px){:root{--hdr:64px}}   /* header height: tablet / mobile */
 header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:var(--hdr)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
+
+/* Logo (inline SVG sprite). Width is set from height so it never stretches. */
+.brand-logo{display:block;flex-shrink:0;color:#10233F}                 /* text colour on light header */
+.brand-logo--full{--lh:52px;height:var(--lh);width:calc(var(--lh)*3.61)}      /* 556 / 154 */
+.brand-logo--compact{--lh:30px;display:none;height:var(--lh);width:calc(var(--lh)*4.557)} /* 556 / 122 */
+.brand-logo--footer{--lh:64px;height:var(--lh);width:calc(var(--lh)*3.61);color:#fff}      /* footer is dark */
+.foot-logo{display:inline-block;margin-bottom:8px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .top .brand-logo{color:#e8eef6}}
+:root[data-theme="dark"] .top .brand-logo{color:#e8eef6}
+@media (max-width:860px){.brand-logo--full{--lh:46px}}
+@media (max-width:640px){.brand-logo--full{display:none}.brand-logo--compact{display:block}}   /* phones: no tagline */
+@media (max-width:360px){.brand-logo--compact{--lh:26px}}
+@media (max-width:480px){.brand-logo--footer{--lh:54px}}
+/* old logo rules below are kept so the other pages keep working until you update them */
 .logo-bg{fill:var(--accent)}
 .logo-k{fill:none;stroke:var(--accent-ink);stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round}
 .logo-dot{fill:var(--signal)}
@@ -63,7 +79,7 @@ header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--b
 .menu-btn span::before{position:absolute;top:-6px}.menu-btn span::after{position:absolute;top:6px}
 @media (max-width:860px){
   .menu-btn{display:inline-flex}
-  #mainNav{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px 16px}
+  #mainNav{display:none;position:absolute;top:var(--hdr);left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px 16px}
   #mainNav.open{display:flex}
   #mainNav a{padding:12px 0;border-bottom:1px solid var(--line)}
   .top .wrap{gap:10px}
@@ -116,7 +132,7 @@ header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--b
 .hero-slider{position:relative;background:#051a24;color:#fff}
 .hs-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .hs-track::-webkit-scrollbar{display:none}
-.hs-slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;position:relative;isolation:isolate;min-height:640px;min-height:clamp(520px,calc(100svh - 64px),820px);display:flex;align-items:center;padding:clamp(28px,6vh,64px) 0 clamp(64px,11vh,96px);margin:0}
+.hs-slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;position:relative;isolation:isolate;min-height:640px;min-height:clamp(520px,calc(100svh - var(--hdr)),820px);display:flex;align-items:center;padding:clamp(28px,6vh,64px) 0 clamp(64px,11vh,96px);margin:0}
 .hs-bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
 .hs-slide--photo::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,26,36,.92) 0%,rgba(5,26,36,.68) 50%,rgba(5,26,36,.15) 100%)}
 .hs-slide--scene{background:radial-gradient(55% 80% at 88% 12%,rgba(255,122,77,.38),transparent 62%),radial-gradient(65% 90% at 8% 100%,rgba(60,196,187,.40),transparent 62%),linear-gradient(160deg,#051a24,#0a3441 60%,#0b2a3a)}
@@ -137,18 +153,18 @@ header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--b
 .hs-dot{width:10px;height:10px;border-radius:999px;border:none;background:rgba(255,255,255,.5);cursor:pointer;padding:0;transition:width .25s,background .25s}
 .hs-dot[aria-selected="true"]{width:32px;background:#fff}
 @media (max-width:860px){
-  .hs-slide{min-height:clamp(520px,calc(100svh - 64px),760px);padding:clamp(28px,5vh,48px) 0 clamp(64px,10vh,90px)}
+  .hs-slide{min-height:clamp(520px,calc(100svh - var(--hdr)),760px);padding:clamp(28px,5vh,48px) 0 clamp(64px,10vh,90px)}
   .hs-slide--scene>.wrap{grid-template-columns:1fr}
   .hs-slide--scene .hero-art{max-width:300px;margin-inline:auto}
   .hs-slide--photo::after{background:linear-gradient(0deg,rgba(5,26,36,.94) 0%,rgba(5,26,36,.6) 65%,rgba(5,26,36,.25) 100%)}
   .hs-btn{display:none}
 }
 @media (max-width:560px){
-  .hs-slide--scene .hero-art,.hs-badges{display:none}   /* mobile par slide chhoti rahe */
+  .hs-slide--scene .hero-art,.hs-badges{display:none}   /* phones: keep the slide short */
   .hs-lead{font-size:1rem}
 }
 @media (min-width:861px) and (max-height:720px){
-  .hs-badges{display:none}                              /* chhoti laptop screen par buttons fold ke upar rahein */
+  .hs-badges{display:none}                              /* short laptop screens: keep buttons above the fold */
 }
 
 /* ---------- 7. Stats band and marquee ---------- */
@@ -344,4 +360,15 @@ footer.site{background:#051a24;color:#9fb0c6;padding:56px 0 28px;font-size:.95re
         padding: 9px 10px;
         font-size: 12px;
     }
+}
+/* phones: keep the footer's last line clear of the floating "Start a project" button */
+@media (max-width:560px){footer.site{padding-bottom:88px}}
+
+/* ---- fixes from CSS review ---- */
+html{scroll-padding-top:calc(var(--hdr) + 12px)}      /* anchor links (#ai, #process...) no longer hide under the sticky header */
+.hs-track{overscroll-behavior-x:contain}              /* swiping the slider does not trigger browser back/forward */
+.tags span{background:color-mix(in srgb,var(--accent) 14%,var(--surface))}  /* dark mode: --tint was never defined, so chips were light teal text on light grey */
+@media (max-width:560px){
+  .hs-dots{bottom:78px}                               /* dots were hidden behind the floating "Start a project" button */
+  .hs-slide{padding-bottom:112px}
 }
