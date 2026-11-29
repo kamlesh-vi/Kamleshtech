@@ -5,17 +5,44 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About us | Kamlesh Tech Solution Expert</title>
 <meta name="description" content="Who we are, why clients choose us and how a project runs.">
+<meta name="theme-color" content="#0b7a75">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="images/logo/kamlesh-icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="images/logo/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="images/logo/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="images/logo/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<!-- Logo sprite: defined once, reused in header and footer. Text uses currentColor so it
+     switches automatically: dark on light header, white on dark footer / dark mode.
+     Copy this block + the header/footer markup to the other pages (about, services, projects, contact). -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="kSwoosh" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#00B982"/><stop offset="1" stop-color="#078F9B"/></linearGradient>
+    <!-- Full logo: swoosh + Kamlesh + TECH SOLUTION EXPERT (desktop / tablet) -->
+    <symbol id="k-logo-full" viewBox="24 -6 556 154">
+      <path d="M72 47 C190 -9 421 -15 531 23 C568 36 574 65 548 105 C566 56 545 35 507 29 C382 7 205 20 72 47Z" fill="url(#kSwoosh)"/>
+      <text x="30" y="111" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="700" letter-spacing="-3" fill="currentColor">Kamlesh</text>
+      <rect x="32" y="135" width="42" height="5" rx="2.5" fill="#079C9B"/>
+      <text x="88" y="144" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600" letter-spacing="1.2" fill="currentColor">TECH SOLUTION EXPERT</text>
+    </symbol>
+    <!-- Compact logo: swoosh + Kamlesh only, tagline removed so it stays readable on phones -->
+    <symbol id="k-logo-compact" viewBox="24 -6 556 122">
+      <path d="M72 47 C190 -9 421 -15 531 23 C568 36 574 65 548 105 C566 56 545 35 507 29 C382 7 205 20 72 47Z" fill="url(#kSwoosh)"/>
+      <text x="30" y="111" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="700" letter-spacing="-3" fill="currentColor">Kamlesh</text>
+    </symbol>
+  </defs>
+</svg>
+
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Kamlesh, Tech Solution Expert">
-      <svg class="logo" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><rect width="40" height="40" rx="10" class="logo-bg"/><path class="logo-k" d="M13 10v20M13 21l12-11M17.5 18l9.5 12"/><circle cx="30" cy="11" r="2.4" class="logo-dot"/></svg>
-      <span class="brand-text"><b>Kamlesh</b><small>TECH SOLUTION EXPERT</small></span>
+    <a class="brand" href="index.html" aria-label="Kamlesh, Tech Solution Expert - home">
+      <svg class="brand-logo brand-logo--full" aria-hidden="true" focusable="false"><use href="#k-logo-full"/></svg>
+      <svg class="brand-logo brand-logo--compact" aria-hidden="true" focusable="false"><use href="#k-logo-compact"/></svg>
     </a>
     <nav id="mainNav" aria-label="Main"><a href="index.html">Home</a><a href="about.html" aria-current="page">About</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></nav>
     <a class="btn primary hdr-cta" href="contact.html">Contact us</a>
@@ -86,7 +113,10 @@
 <footer class="site">
   <div class="wrap">
     <div class="foot-grid">
-      <div class="foot-brand"><b>Kamlesh</b><span class="mono">TECH SOLUTION EXPERT</span><p>Websites, web applications and cloud hosting, built, tested and supported.</p></div>
+      <div class="foot-brand">
+        <a class="foot-logo" href="index.html" aria-label="Kamlesh, Tech Solution Expert - home"><svg class="brand-logo brand-logo--footer" aria-hidden="true" focusable="false"><use href="#k-logo-full"/></svg></a>
+        <p>Websites, web applications and cloud hosting, built, tested and supported.</p>
+      </div>
       <div><h3>Pages</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul></div>
       <div><h3>Contact</h3><ul><li class="mono">kamleshtech@gmail.com</li><li class="mono">+91 6394260066</li><li><a href="contact.html">Send an enquiry</a></li></ul></div>
     </div>

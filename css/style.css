@@ -361,8 +361,8 @@ footer.site{background:#051a24;color:#9fb0c6;padding:56px 0 28px;font-size:.95re
         font-size: 12px;
     }
 }
-/* phones: keep the footer's last line clear of the floating "Start a project" button */
-@media (max-width:560px){footer.site{padding-bottom:88px}}
+/* keep the footer last line clear of the floating "Start a project" button */
+footer.site{padding-bottom:88px}
 
 /* ---- fixes from CSS review ---- */
 html{scroll-padding-top:calc(var(--hdr) + 12px)}      /* anchor links (#ai, #process...) no longer hide under the sticky header */
