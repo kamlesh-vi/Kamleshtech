@@ -49,144 +49,105 @@
 <section class="page-hero">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span>Careers</span></nav>
-    <h1>Join us, <em>build with us</em></h1>
+    <h1>Explore <em>careers</em></h1>
     <p>We are hiring experienced engineers who can take a feature from code to production. See the current openings below.</p>
   </div>
 </section>
 
-<section class="section">
+<nav class="tabs-bar" aria-label="Page sections"><div class="wrap"><a href="#openings" class="on">Explore Careers</a><a href="#how-to-apply">How to apply</a><a href="#faq">FAQ</a></div></nav>
+
+<section class="section" id="openings">
   <div class="wrap">
-    <div class="sec-head"><span class="mono">CURRENT OPENINGS</span><h2>Open <em>positions</em></h2><p>3 positions open right now: 2 Full Stack Developers and 1 DevOps Engineer.</p></div>
+    <div class="sec-head"><span class="mono">CURRENT OPENINGS</span><h2>Help us build <em>what is next</em></h2><p>We are hiring experienced engineers who can take a feature from code to production.</p></div>
+
+    <form class="job-filter" id="jobFilter" aria-label="Filter openings">
+      <label>Minimum Experience
+        <select id="fMin"><option value="">Any</option><option value="1">1 yr</option><option value="2">2 yr</option><option value="3">3 yr</option><option value="4">4 yr</option><option value="5">5 yr</option><option value="6">6 yr</option><option value="7">7 yr</option><option value="8">8 yr</option><option value="9">9 yr</option><option value="10">10 yr</option></select>
+      </label>
+      <label>Maximum Experience
+        <select id="fMax"><option value="">Any</option><option value="1">1 yr</option><option value="2">2 yr</option><option value="3">3 yr</option><option value="4">4 yr</option><option value="5">5 yr</option><option value="6">6 yr</option><option value="7">7 yr</option><option value="8">8 yr</option><option value="9">9 yr</option><option value="10">10 yr</option></select>
+      </label>
+      <label>Department
+        <select id="fDept"><option value="">All departments</option><option>Development</option><option>DevOps</option></select>
+      </label>
+      <div class="job-filter-btns">
+        <button class="btn" type="reset" id="fClear">Clear</button>
+        <button class="btn primary" type="submit">Apply</button>
+      </div>
+    </form>
+    <p class="job-found" id="jobFound" aria-live="polite"><b id="jobCount">3</b> Jobs Found</p>
 
     <div class="jobs" id="jobList">
-
-      <article class="job" id="full-stack">
+      <article class="job" id="full-stack" data-dept="Development" data-min="5" data-max="6" data-openings="2">
         <div class="job-top">
-          <div>
+          <span class="job-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span>
+          <div class="job-title">
             <h3>Full Stack Developer</h3>
-            <span class="mono">2 openings</span>
+            <span class="job-id mono">KTE-FS-01</span>
           </div>
-          <span class="job-status">Hiring now</span>
+          <span class="job-count">2 openings</span>
         </div>
-        <ul class="job-meta">
-          <li>5 to 6 years experience</li>
-          <li>Full time</li>
-          <li>2 positions</li>
-        </ul>
-        <p>You will build web applications end to end: user interface, back-end logic, APIs and database. You will own features from requirement to release.</p>
-        <div class="job-cols">
-          <div>
-            <h4>Responsibilities</h4>
-            <ul class="list">
-              <li>Design, build and maintain web applications and REST APIs</li>
-              <li>Develop responsive front ends from design files</li>
-              <li>Write clean, tested and well documented code</li>
-              <li>Design database tables and write optimised queries</li>
-              <li>Fix bugs, improve page speed and handle production issues</li>
-              <li>Review code and support junior developers</li>
-            </ul>
-          </div>
-          <div>
-            <h4>Required skills</h4>
-            <ul class="list">
-              <li>5 to 6 years of full stack development experience</li>
-              <li>Front end: HTML5, CSS3, JavaScript (ES6+), and React or a similar framework</li>
-              <li>Back end: PHP (Laravel or Drupal) or Node.js</li>
-              <li>Database: MySQL or PostgreSQL</li>
-              <li>REST API design and third-party integrations</li>
-              <li>Git and version control workflow</li>
-              <li>Basic knowledge of web security (XSS, SQL injection, authentication)</li>
-            </ul>
-          </div>
-          <div>
-            <h4>Good to have</h4>
-            <ul class="list">
-              <li>Experience with Drupal or another CMS</li>
-              <li>Basic AWS and Linux server knowledge</li>
-              <li>Docker and CI/CD basics</li>
-              <li>Experience with SEO and Core Web Vitals</li>
-            </ul>
-          </div>
-          <div>
-            <h4>Qualification</h4>
-            <ul class="list">
-              <li>B.Tech / B.E. / BCA / MCA or equivalent experience</li>
-              <li>Good communication and ability to work with clients</li>
-            </ul>
-          </div>
+        <p class="job-line"><span>Development</span><span>India</span><span>Posted On: 29 Nov 2026</span></p>
+        <div class="job-facts">
+          <div><small>Experience</small><b>5 to 6 years</b></div>
+          <div><small>Job type</small><b>Full time</b></div>
+          <div><small>Openings</small><b>2</b></div>
         </div>
-        <div class="job-actions">
-          <a class="btn primary" href="mailto:kamleshtech@gmail.com?subject=Application%3A%20Full%20Stack%20Developer">Apply by email</a>
-          <a class="btn" href="contact.html">Ask a question</a>
-        </div>
+        <p class="job-desc">Build web applications end to end: user interface, back-end logic, APIs and database. Own features from requirement to release.</p>
+        <ul class="tags" aria-label="Key skills"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li><li>PHP / Node.js</li><li>MySQL</li><li>REST API</li><li>Git</li></ul>
+        <details class="job-more">
+          <summary class="btn primary"><span class="t-open">View Details</span><span class="t-close">Hide Details</span></summary>
+          <div class="job-cols">
+            <div class="job-box"><h4>Responsibilities</h4><ul><li>Design, build and maintain web applications and REST APIs</li><li>Develop responsive front ends from design files</li><li>Write clean, tested and well documented code</li><li>Design database tables and write optimised queries</li><li>Fix bugs, improve page speed and handle production issues</li><li>Review code and support junior developers</li></ul></div>
+            <div class="job-box"><h4>Requirements</h4><ul><li>5 to 6 years of full stack development experience</li><li>Front end: HTML5, CSS3, JavaScript (ES6+), React or a similar framework</li><li>Back end: PHP (Laravel or Drupal) or Node.js</li><li>Database: MySQL or PostgreSQL</li><li>REST API design and third-party integrations</li><li>Git and version control workflow</li><li>Basic knowledge of web security (XSS, SQL injection, authentication)</li></ul></div>
+            <div class="job-box plus"><h4>Good to have</h4><ul><li>Experience with Drupal or another CMS</li><li>Basic AWS and Linux server knowledge</li><li>Docker and CI/CD basics</li><li>Experience with SEO and Core Web Vitals</li></ul></div>
+            <div class="job-box"><h4>Qualification</h4><ul><li>B.Tech / B.E. / BCA / MCA or equivalent experience</li><li>Good communication and ability to work with clients</li></ul></div>
+          </div>
+          <div class="job-actions">
+            <a class="btn primary" href="mailto:kamleshtech@gmail.com?subject=Application%3A%20Full%20Stack%20Developer%20(KTE-FS-01)">Apply by email</a>
+            <a class="btn" href="contact.html">Ask a question</a>
+          </div>
+        </details>
       </article>
 
-      <article class="job" id="devops">
+      <article class="job" id="devops" data-dept="DevOps" data-min="5" data-max="6" data-openings="1">
         <div class="job-top">
-          <div>
+          <span class="job-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 010-8 5 5 0 019.6-1A4.5 4.5 0 0117 18H7z"/><path d="M12 12v4M10 14h4"/></svg></span>
+          <div class="job-title">
             <h3>DevOps Engineer</h3>
-            <span class="mono">1 opening</span>
+            <span class="job-id mono">KTE-DO-01</span>
           </div>
-          <span class="job-status">Hiring now</span>
+          <span class="job-count">1 opening</span>
         </div>
-        <ul class="job-meta">
-          <li>5 to 6 years experience</li>
-          <li>Full time</li>
-          <li>1 position</li>
-        </ul>
-        <p>You will run the servers, pipelines and cloud setup behind our websites and web applications, and keep them fast, secure and available.</p>
-        <div class="job-cols">
-          <div>
-            <h4>Responsibilities</h4>
-            <ul class="list">
-              <li>Set up and manage cloud hosting on AWS (EC2, ALB, RDS, S3, CloudFront, Route 53)</li>
-              <li>Build and maintain CI/CD pipelines and automated deployments</li>
-              <li>Monitor uptime, logs and performance, and set up alerts</li>
-              <li>Manage backups, disaster recovery and server patching</li>
-              <li>Handle security hardening, firewalls, SSL and WAF</li>
-              <li>Troubleshoot production issues and reduce downtime</li>
-            </ul>
-          </div>
-          <div>
-            <h4>Required skills</h4>
-            <ul class="list">
-              <li>5 to 6 years of DevOps or system administration experience</li>
-              <li>Strong with AWS and Linux (Ubuntu / Amazon Linux)</li>
-              <li>Nginx or Apache, PHP-FPM and MySQL server administration</li>
-              <li>Docker and CI/CD tools (GitHub Actions, GitLab CI or Jenkins)</li>
-              <li>Shell scripting, and Python or similar for automation</li>
-              <li>Monitoring and logging tools (CloudWatch, Grafana or similar)</li>
-              <li>Git and release management</li>
-            </ul>
-          </div>
-          <div>
-            <h4>Good to have</h4>
-            <ul class="list">
-              <li>Terraform or other infrastructure as code</li>
-              <li>Kubernetes or ECS / Fargate</li>
-              <li>Auto Scaling and load balancing setup</li>
-              <li>Experience hosting Drupal or WordPress sites</li>
-            </ul>
-          </div>
-          <div>
-            <h4>Qualification</h4>
-            <ul class="list">
-              <li>B.Tech / B.E. / BCA / MCA or equivalent experience</li>
-              <li>AWS certification is a plus</li>
-            </ul>
-          </div>
+        <p class="job-line"><span>DevOps</span><span>India</span><span>Posted On: 29 Nov 2026</span></p>
+        <div class="job-facts">
+          <div><small>Experience</small><b>5 to 6 years</b></div>
+          <div><small>Job type</small><b>Full time</b></div>
+          <div><small>Openings</small><b>1</b></div>
         </div>
-        <div class="job-actions">
-          <a class="btn primary" href="mailto:kamleshtech@gmail.com?subject=Application%3A%20DevOps%20Engineer">Apply by email</a>
-          <a class="btn" href="contact.html">Ask a question</a>
-        </div>
+        <p class="job-desc">Run the servers, pipelines and cloud setup behind our websites and web applications, and keep them fast, secure and available.</p>
+        <ul class="tags" aria-label="Key skills"><li>AWS</li><li>Linux</li><li>Nginx / Apache</li><li>Docker</li><li>CI/CD</li><li>Shell / Python</li><li>Monitoring</li><li>Git</li></ul>
+        <details class="job-more">
+          <summary class="btn primary"><span class="t-open">View Details</span><span class="t-close">Hide Details</span></summary>
+          <div class="job-cols">
+            <div class="job-box"><h4>Responsibilities</h4><ul><li>Set up and manage cloud hosting on AWS (EC2, ALB, RDS, S3, CloudFront, Route 53)</li><li>Build and maintain CI/CD pipelines and automated deployments</li><li>Monitor uptime, logs and performance, and set up alerts</li><li>Manage backups, disaster recovery and server patching</li><li>Handle security hardening, firewalls, SSL and WAF</li><li>Troubleshoot production issues and reduce downtime</li></ul></div>
+            <div class="job-box"><h4>Requirements</h4><ul><li>5 to 6 years of DevOps or system administration experience</li><li>Strong with AWS and Linux (Ubuntu / Amazon Linux)</li><li>Nginx or Apache, PHP-FPM and MySQL server administration</li><li>Docker and CI/CD tools (GitHub Actions, GitLab CI or Jenkins)</li><li>Shell scripting, and Python or similar for automation</li><li>Monitoring and logging tools (CloudWatch, Grafana or similar)</li><li>Git and release management</li></ul></div>
+            <div class="job-box plus"><h4>Good to have</h4><ul><li>Terraform or other infrastructure as code</li><li>Kubernetes or ECS / Fargate</li><li>Auto Scaling and load balancing setup</li><li>Experience hosting Drupal or WordPress sites</li></ul></div>
+            <div class="job-box"><h4>Qualification</h4><ul><li>B.Tech / B.E. / BCA / MCA or equivalent experience</li><li>AWS certification is a plus</li></ul></div>
+          </div>
+          <div class="job-actions">
+            <a class="btn primary" href="mailto:kamleshtech@gmail.com?subject=Application%3A%20DevOps%20Engineer%20(KTE-DO-01)">Apply by email</a>
+            <a class="btn" href="contact.html">Ask a question</a>
+          </div>
+        </details>
       </article>
 
     </div>
+    <p class="job-empty" id="jobEmpty" hidden>No openings match these filters. Clear the filters or send us your profile, we will contact you when a matching role opens.</p>
   </div>
 </section>
 
-<section class="section section--alt">
+<section class="section section--alt" id="how-to-apply">
   <div class="wrap">
     <div class="sec-head"><span class="mono">HOW TO APPLY</span><h2>Simple <em>hiring process</em></h2><p>Send your details by email. We reply to every application.</p></div>
     <div class="how">
@@ -196,6 +157,20 @@
       <div><b>04</b>Final conversation and offer.</div>
     </div>
     <p class="note">Mail to <span class="mono">kamleshtech@gmail.com</span> with the position name in the subject line.</p>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="sec-head"><span class="mono">FAQ</span><h2>Most common <em>queries</em></h2></div>
+    <div class="faq">
+      <details><summary>How do I apply?</summary><p>Send your CV by email to kamleshtech@gmail.com and put the position name and Job ID in the subject line. You can also use the Apply by email button on each opening.</p></details>
+      <details><summary>What should I include in my application?</summary><p>Your CV, current role and company, notice period, expected salary, and links to your work such as GitHub or live projects.</p></details>
+      <details><summary>What is the hiring process?</summary><p>We review your profile, shortlist candidates, hold a technical discussion on your past projects, give a practical task, and finish with a final conversation.</p></details>
+      <details><summary>Can freshers or people with less experience apply?</summary><p>The current openings are for 5 to 6 years of experience. If you have less, you can still send your profile and we will contact you when a matching role opens.</p></details>
+      <details><summary>Will I get a reply?</summary><p>We reply to shortlisted candidates by email or phone. Please keep your contact details correct in your CV.</p></details>
+      <details><summary>I do not see my role. What should I do?</summary><p>Send your profile anyway to kamleshtech@gmail.com. We will get in touch when a matching position opens.</p></details>
+    </div>
   </div>
 </section>
 
@@ -223,5 +198,6 @@
 <a class="sticky-cta" href="contact.html">Start a project</a>
 <script src="js/data.js"></script>
 <script src="js/main.js"></script>
+<script src="js/careers.js"></script>
 </body>
 </html>

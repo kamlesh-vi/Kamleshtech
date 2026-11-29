@@ -372,26 +372,98 @@ html{scroll-padding-top:calc(var(--hdr) + 12px)}      /* anchor links (#ai, #pro
   .hs-dots{bottom:78px}                               /* dots were hidden behind the floating "Start a project" button */
   .hs-slide{padding-bottom:112px}
 }
-
+eers style add
+ · CSS
 /* ===== Careers page (add at the end of css/style.css) ===== */
-.jobs{display:grid;gap:20px}
-.job{border:1px solid rgba(11,122,117,.25);border-radius:14px;padding:24px 26px;background:#fff;color:#1c2b2a}
-.job-top{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:flex-start}
-.job h3{margin:0 0 6px;font-size:1.35rem}
-.job-meta{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0;list-style:none}
-.job-meta li{font-family:"IBM Plex Mono",monospace;font-size:.78rem;padding:4px 10px;border-radius:999px;background:rgba(11,122,117,.1);color:#0b7a75}
-.job-status{font-family:"IBM Plex Mono",monospace;font-size:.78rem;padding:4px 10px;border-radius:999px;background:#0b7a75;color:#fff}
-.job p{margin:14px 0 0}
-.job h4{margin:18px 0 6px;font-size:1rem}
-.job ul.list{margin:0;padding-left:1.15rem}
-.job ul.list li{margin:4px 0}
-.job-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 28px}
-.job-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:8px}
-.how div{border:1px solid rgba(11,122,117,.2);border-radius:12px;padding:16px 18px;background:#fff;color:#1c2b2a}
-.how b{display:block;font-family:"IBM Plex Mono",monospace;color:#0b7a75;margin-bottom:4px}
-.empty-note{display:none}
+html{scroll-behavior:smooth}
+#openings,#how-to-apply,#faq{scroll-margin-top:130px}
+ 
+/* section tabs */
+.tabs-bar{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid rgba(11,122,117,.15)}
+.tabs-bar .wrap{display:flex;gap:6px;overflow-x:auto}
+.tabs-bar a{flex:none;padding:15px 18px;font-weight:600;color:#1c2b2a;text-decoration:none;border-bottom:3px solid transparent}
+.tabs-bar a:hover{color:#0b7a75}
+.tabs-bar a.on{color:#0b7a75;border-bottom-color:#00B982}
+ 
+/* filter bar */
+.job-filter{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;align-items:end;padding:20px;border-radius:16px;background:#f4faf9;border:1px solid rgba(11,122,117,.15)}
+.job-filter label{display:grid;gap:6px;font-size:.82rem;font-weight:600;color:#0b7a75}
+.job-filter select{font:inherit;font-weight:400;padding:11px 12px;border-radius:10px;border:1px solid rgba(11,122,117,.3);background:#fff;color:#1c2b2a}
+.job-filter-btns{display:flex;gap:10px}
+.job-found{margin:20px 0 18px;font-size:1.05rem}
+.job-found b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.5rem;color:#0b7a75}
+.job-empty{padding:22px;border-radius:14px;background:#fff3d6;color:#6b4700;border:1px solid #f1d58a}
+ 
+/* job cards */
+.jobs{display:grid;gap:22px}
+.job{position:relative;overflow:hidden;border:1px solid rgba(11,122,117,.18);border-radius:18px;padding:28px 28px 24px;background:#fff;color:#1c2b2a;box-shadow:0 10px 30px rgba(11,60,58,.08);transition:box-shadow .2s ease}
+.job[hidden]{display:none}
+.job::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(#00B982,#078F9B)}
+.job:hover{box-shadow:0 16px 38px rgba(11,60,58,.14)}
+.job-top{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.job-ico{flex:none;width:54px;height:54px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#00B982,#078F9B);color:#fff}
+.job-ico svg{width:27px;height:27px}
+.job-title{flex:1;min-width:200px}
+.job h3{margin:0;font-size:1.45rem;line-height:1.2}
+.job-id{display:inline-block;margin-top:4px;font-size:.8rem;color:#5b6f6e}
+.job-count{font-family:"IBM Plex Mono",monospace;font-size:.82rem;font-weight:500;padding:5px 14px;border-radius:999px;background:#fff3d6;color:#8a5a00;border:1px solid #f1d58a}
+.job-line{display:flex;flex-wrap:wrap;gap:6px 0;margin:16px 0 0;font-size:.9rem;color:#5b6f6e}
+.job-line span+span::before{content:"|";margin:0 12px;color:rgba(11,122,117,.4)}
+.job-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:18px}
+.job-facts div{padding:12px 14px;border-radius:12px;background:rgba(11,122,117,.07)}
+.job-facts small{display:block;font-size:.75rem;color:#5b6f6e}
+.job-facts b{font-size:1rem;color:#0b7a75}
+.job-desc{margin:16px 0 0;font-size:1.02rem;line-height:1.6}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.tags li{font-family:"IBM Plex Mono",monospace;font-size:.78rem;padding:5px 12px;border-radius:999px;border:1px solid rgba(11,122,117,.35);color:#0b7a75;background:#fff}
+ 
+/* View Details (details/summary, works without JS) */
+.job-more{margin-top:22px}
+.job-more>summary{list-style:none;cursor:pointer;display:inline-block}
+.job-more>summary::-webkit-details-marker{display:none}
+.job-more .t-close{display:none}
+.job-more[open] .t-open{display:none}
+.job-more[open] .t-close{display:inline}
+.job-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px;margin-top:22px}
+.job-box{border-radius:14px;padding:18px 20px;background:#f4faf9;border:1px solid rgba(11,122,117,.12)}
+.job-box h4{margin:0 0 10px;font-size:1.02rem;display:flex;align-items:center;gap:8px}
+.job-box h4::before{content:"";width:6px;height:18px;border-radius:3px;background:linear-gradient(#00B982,#078F9B)}
+.job-box ul{margin:0;padding:0;list-style:none}
+.job-box li{position:relative;padding:5px 0 5px 28px;line-height:1.5}
+.job-box li::before{content:"";position:absolute;left:0;top:9px;width:18px;height:18px;border-radius:50%;background:#00B982 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L19 7'/%3E%3C/svg%3E") center/11px no-repeat}
+.job-box.plus li::before{background:#078F9B url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/11px no-repeat}
+.job-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;padding-top:18px;border-top:1px dashed rgba(11,122,117,.3)}
+ 
+/* how to apply */
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:8px}
+.how div{border:1px solid rgba(11,122,117,.18);border-radius:16px;padding:22px 20px 18px;background:#fff;color:#1c2b2a;box-shadow:0 6px 18px rgba(11,60,58,.06)}
+.how b{display:grid;place-items:center;width:40px;height:40px;margin-bottom:12px;border-radius:12px;font-family:"Bricolage Grotesque",sans-serif;font-size:1.05rem;color:#fff;background:linear-gradient(135deg,#00B982,#078F9B)}
+ 
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:860px}
+.faq details{border:1px solid rgba(11,122,117,.18);border-radius:14px;background:#fff;color:#1c2b2a}
+.faq summary{cursor:pointer;list-style:none;padding:16px 52px 16px 20px;font-weight:600;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:1.5rem;color:#0b7a75}
+.faq details[open] summary::after{content:"\2212"}
+.faq details[open] summary{color:#0b7a75}
+.faq p{margin:0;padding:0 20px 18px;line-height:1.6}
+ 
+@media (max-width:600px){
+  .job{padding:22px 16px 20px 20px}
+  .job h3{font-size:1.25rem}
+  .job-actions .btn,.job-more>summary{flex:1 1 100%;text-align:center}
+  .job-more>summary{display:block}
+  .job-filter-btns .btn{flex:1}
+}
 @media (prefers-color-scheme:dark){
-  .job,.how div{background:rgba(255,255,255,.04);color:inherit;border-color:rgba(255,255,255,.14)}
-  .job-meta li{background:rgba(255,255,255,.08);color:#7fe0d8}
+  .tabs-bar,.job,.how div,.faq details{background:rgba(255,255,255,.05);color:inherit;border-color:rgba(255,255,255,.14);box-shadow:none}
+  .tabs-bar a{color:inherit}
+  .job-filter,.job-box{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.1)}
+  .job-filter select{background:#12201f;color:inherit;border-color:rgba(255,255,255,.2)}
+  .job-facts div{background:rgba(255,255,255,.07)}
+  .job-facts b,.job-found b,.tabs-bar a.on,.faq details[open] summary{color:#7fe0d8}
+  .tags li{background:transparent;color:#7fe0d8;border-color:rgba(127,224,216,.4)}
+  .job-count{background:rgba(241,213,138,.15);color:#f1d58a;border-color:rgba(241,213,138,.4)}
+  .job-id,.job-line,.job-facts small{color:#9fb5b3}
 }
