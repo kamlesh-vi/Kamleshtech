@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160"><style>
+.f-s{fill:#fff}.f-a{fill:#0b7a75}.f-sig{fill:#d9481f}.f-l{fill:#d5dce5}.f-ink{fill:#0d1b2a}.f-m{fill:#52627a}
+.f-tint{fill:#d8eaea}.f-tint2{fill:#bbdad8}
+.st-l{stroke:#d5dce5;stroke-width:1.5}
+.st-a{fill:none;stroke:#0b7a75;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.st-sig{fill:none;stroke:#d9481f;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.st-ink{fill:none;stroke:#0d1b2a;stroke-width:2.5;stroke-linecap:round}
+.st-sigink{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round}
+text{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:600}
+.tx{fill:#0d1b2a}.ta{fill:#fff}.ts{fill:#fff}
+</style><rect x="26" y="104" width="26" height="36" rx="5" class="f-tint2"/><rect x="60" y="86" width="26" height="54" rx="5" class="f-tint2"/><rect x="94" y="66" width="26" height="74" rx="5" class="f-tint2"/><rect x="128" y="42" width="26" height="98" rx="5" class="f-a"/>
+<path d="M30 92l34-14 34-16 32-24" class="st-sig"/>
+<circle cx="190" cy="82" r="34" class="f-s st-l"/><path d="M160 94a31 31 0 1 1 60 0" class="st-a"/><text x="190" y="90" text-anchor="middle" font-size="22" font-weight="800" class="tx">98</text>
+<rect x="164" y="124" width="52" height="16" rx="8" class="f-tint2"/><text x="190" y="136" text-anchor="middle" font-size="10" class="tx">SEO ok</text></svg>

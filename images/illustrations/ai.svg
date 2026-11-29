@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160"><style>
+.f-s{fill:#fff}.f-a{fill:#0b7a75}.f-sig{fill:#d9481f}.f-l{fill:#d5dce5}.f-ink{fill:#0d1b2a}.f-tint{fill:#d8eaea}.f-tint2{fill:#bbdad8}
+.st-l{stroke:#d5dce5;stroke-width:1.5}.st-a{fill:none;stroke:#0b7a75;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.st-sig{fill:none;stroke:#d9481f;stroke-width:3.5;stroke-linecap:round}
+text{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700}</style>
+<rect x="22" y="22" width="120" height="70" rx="14" class="f-s st-l"/><path d="M50 92l-6 22 28-22z" class="f-s st-l"/><rect x="48" y="89" width="22" height="5" class="f-s"/>
+<rect x="40" y="40" width="64" height="8" rx="4" class="f-ink"/><rect x="40" y="56" width="90" height="7" rx="3.5" class="f-l"/><rect x="40" y="69" width="56" height="7" rx="3.5" class="f-l"/>
+<g class="st-a"><path d="M170 36v-10M170 96v-10M140 66h-10M210 66h10"/></g><circle cx="170" cy="66" r="25" class="f-a"/>
+<path d="M170 50l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" class="f-s"/>
+<rect x="150" y="116" width="60" height="26" rx="13" class="f-tint2"/><text x="180" y="133" text-anchor="middle" font-size="12" class="f-ink">RAG</text>
+<circle cx="30" cy="128" r="7" class="f-sig"/><circle cx="52" cy="140" r="5" class="f-a"/><circle cx="76" cy="126" r="6" class="f-tint2"/>
+<path d="M30 128L52 140L76 126" class="st-sig" stroke-width="2"/></svg>

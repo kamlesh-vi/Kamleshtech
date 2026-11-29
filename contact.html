@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Kamlesh Tech Solution Expert</title>
+<meta name="description" content="Tell us about your project and get the next steps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Kamlesh, Tech Solution Expert">
+      <svg class="logo" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><rect width="40" height="40" rx="10" class="logo-bg"/><path class="logo-k" d="M13 10v20M13 21l12-11M17.5 18l9.5 12"/><circle cx="30" cy="11" r="2.4" class="logo-dot"/></svg>
+      <span class="brand-text"><b>Kamlesh</b><small>TECH SOLUTION EXPERT</small></span>
+    </a>
+    <nav id="mainNav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="contact.html" aria-current="page">Contact</a></nav>
+    <a class="btn primary hdr-cta" href="contact.html">Contact us</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-controls="mainNav" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span>Contact</span></nav>
+    <h1>Tell us about <em>your project</em></h1>
+    <p>Share what you want to build or improve and we will reply with the next steps.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap contact">
+    <div class="contact-card">
+      <img class="contact-img" src="images/photos/feature.jpg" alt="Team member on a phone call" loading="lazy">
+      <p>Write the details in the form and copy the message, then send it to us.</p>
+      <p style="margin-top:16px"><b>Email:</b> <span class="mono">you@example.com</span><br><b>Phone:</b> <span class="mono">+91 00000 00000</span></p>
+    </div>
+    <form class="contact-card" id="enquiry" novalidate>
+      <label for="fName">Your name<input id="fName" type="text" autocomplete="name"></label>
+      <label for="fType">What do you need?
+        <select id="fType">
+          <option>New website</option>
+          <option>Web application or portal</option>
+          <option>CMS development (Drupal, WordPress)</option>
+          <option>Speed or SEO work</option>
+          <option>Hosting or cloud setup</option>
+          <option>Maintenance and support</option>
+          <option>Monitoring or tools</option>
+          <option>Something else</option>
+        </select>
+      </label>
+      <label for="fTech">Technology (if known)<input id="fTech" type="text" placeholder="e.g. Drupal 10, PHP 8.3, AWS"></label>
+      <label for="fMsg">Details<textarea id="fMsg"></textarea></label>
+      <button class="btn signal" type="submit">Copy my message</button>
+      <div class="out" id="out" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+<section class="section section--alt">
+  <div class="wrap">
+    <div class="sec-head"><span class="mono">QUESTIONS</span><h2>Questions <em>before you start</em></h2></div>
+    <div class="faq">
+      <details open><summary>Will my live website go down while you work on it?</summary><p>No. The work is done on a staging copy. The live site is switched over only after testing, with a rollback plan ready, so downtime is kept to a minimum or avoided.</p></details>
+      <details><summary>Can you improve a website that someone else built?</summary><p>Yes. We review what exists, then add features, fix problems or improve it. Your content, links and design stay as they are unless you ask for changes.</p></details>
+      <details><summary>Can you work with a technology that is not on your list?</summary><p>Tell us what you use. If it is a good fit we will say so, and if we need to learn something new we will tell you before we start.</p></details>
+      <details><summary>How long does a project take?</summary><p>It depends on size. After the discovery call you get a written timeline, so you know the dates before any work begins.</p></details>
+      <details><summary>Do you offer support after launch?</summary><p>Yes. We can keep monitoring the site, apply updates and fix issues after the project is delivered.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand"><b>Kamlesh</b><span class="mono">TECH SOLUTION EXPERT</span><p>Websites, web applications and cloud hosting, built, tested and supported.</p></div>
+      <div><h3>Pages</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h3>Contact</h3><ul><li class="mono">you@example.com</li><li class="mono">+91 00000 00000</li><li><a href="contact.html">Send an enquiry</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>© <span id="yr"></span> Kamlesh · Tech Solution Expert</span><span class="mono">Websites · Web apps · Support</span></div>
+  </div>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

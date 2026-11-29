@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160"><style>
+.f-s{fill:#fff}.f-a{fill:#0b7a75}.f-sig{fill:#d9481f}.f-l{fill:#d5dce5}.f-ink{fill:#0d1b2a}.f-tint{fill:#d8eaea}.f-tint2{fill:#bbdad8}
+.st-l{stroke:#d5dce5;stroke-width:1.5}.st-a{fill:none;stroke:#0b7a75;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.st-sig{fill:none;stroke:#d9481f;stroke-width:3.5;stroke-linecap:round}
+text{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700}</style>
+<circle cx="70" cy="80" r="36" class="f-a"/><circle cx="70" cy="80" r="14" class="f-s"/>
+<g class="st-a" stroke="#0b7a75"><path d="M70 30v10M70 120v10M20 80h10M110 80h10M35 45l7 7M98 108l7 7M35 115l7-7M98 52l7-7"/></g>
+<circle cx="170" cy="46" r="22" class="f-tint2"/><path d="M160 46l8 8 14-16" class="st-a"/>
+<rect x="132" y="84" width="82" height="22" rx="11" class="f-s st-l"/><rect x="138" y="90" width="40" height="10" rx="5" class="f-sig"/>
+<rect x="132" y="114" width="82" height="22" rx="11" class="f-s st-l"/><rect x="138" y="120" width="62" height="10" rx="5" class="f-a"/></svg>
